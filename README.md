@@ -1,49 +1,128 @@
-# NLP From Scratch 🚀
+<div align="center">
 
-My journey of learning Natural Language Processing (NLP) from text cleaning to RNNs — explained in simple English with runnable Python examples.
+# 🧠 NLP From Scratch 🚀
 
-## Goal
+**My hands-on journey from cleaning raw text to understanding Neural Networks — in simple English with runnable Python code.**
 
-Learn and practice:
+![Days Completed](https://img.shields.io/badge/Progress-3%20%2F%203%20Days-2ea44f?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![NLTK](https://img.shields.io/badge/NLTK-Preprocessing-154f5b?style=for-the-badge)
+![NumPy](https://img.shields.io/badge/NumPy-RNN%20Math-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-Vectorization-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)
 
-- Text Preprocessing (NLTK)
-- Text Vectorization (OHE, BoW, N-Grams, TF-IDF)
-- Word Embeddings & Word2Vec
-- Deep Learning for NLP (Simple RNN, BPTT, Vanishing Gradient)
+[📚 Daily Roadmap](#-daily-roadmap) • [🧪 Quick Start](#-quick-start) • [🔮 What's Next](#-whats-next) • [🤝 Connect](#-connect-with-me)
 
-## Rules
+</div>
 
-Every day:
+---
 
-1. Learn the core concepts
-2. Run simple Python examples
-3. Write clean notes in simple English
-4. Push one GitHub commit and share progress on LinkedIn & X
+## 💡 The Big Picture
 
-## Progress
+Computers don't read English or Hindi — they only understand **numbers (`0, 1, 2...`)**.
+Every NLP project follows one simple story:
 
-- [x] Day 1 (25 Dec 2026) - Text Preprocessing & Cleaning (NLTK)
-- [x] Day 2 (26 Dec 2026) - Text to Numbers: Vectorization & Word2Vec
-- [x] Day 3 (27 Dec 2026) - Simple RNN, BPTT & Vanishing Gradient
+```mermaid
+flowchart LR
+    A["📝 Raw Text"] --> B["🧹 Clean & Tokenize\n(Day 1)"]
+    B --> C["🔢 Convert to Numbers\n(Day 2)"]
+    C --> D["🧠 Learn Sequences\n(Day 3)"]
+    D --> E["🎯 Smart Predictions\n(Sentiment, Chatbots, etc.)"]
+```
 
-## Repository Structure
+---
+
+## 📚 Daily Roadmap
+
+| Day | Date | Module | Key Concepts | Notes | Code | Status |
+| :-: | :-: | --- | --- | :-: | :-: | :-: |
+| **01** | 25 Dec 2026 | **Text Preprocessing** | Tokenization, Stemming, Lemmatization, Stopwords, POS Tagging, NER | [📖 Notes](./day-01-text-preprocessing/README.md) | [🐍 Code](./day-01-text-preprocessing/text_preprocessing.py) | ✅ Done |
+| **02** | 26 Dec 2026 | **Text to Numbers** | One-Hot Encoding, BoW, N-Grams, TF-IDF, Word2Vec (CBOW / Skip-Gram), Avg Word2Vec | [📖 Notes](./day-02-text-vectorization/README.md) | [🐍 Code](./day-02-text-vectorization/text_vectorization.py) | ✅ Done |
+| **03** | 27 Dec 2026 | **Simple RNN** | ANN vs RNN, Forward Pass, Parameter Count, BPTT, Vanishing Gradient | [📖 Notes](./day-03-simple-rnn/README.md) | [🐍 Code](./day-03-simple-rnn/simple_rnn.py) | ✅ Done |
+
+<details>
+<summary><b>⚡ Quick TL;DR — Click to peek inside each day</b></summary>
+
+<br>
+
+- **Day 1 — Cleaning Text:** Split paragraphs into sentences/words, drop noisy stopwords (`the`, `is`, `am`), cut words with Stemming or normalize cleanly with Lemmatization, and tag grammar (POS) + names/places (NER).
+- **Day 2 — Counting → Meaning:** Start with sparse counts (`OHE`, `BoW`, `N-Grams`, `TF-IDF`) and upgrade to dense meaning-aware vectors (`Word2Vec`: `king - man + woman ≈ queen`).
+- **Day 3 — Reading in Order:** Unlike ANNs, RNNs remember previous words via hidden state. On long sentences, Sigmoid's tiny max derivative (`0.25`) shrinks gradients toward `0` (`0.25^50 ≈ 7.89e-31`) — motivating LSTMs & GRUs!
+
+</details>
+
+---
+
+## 🎯 My Daily Rules
+
+1. 📖 Learn one core NLP theme in simple English
+2. 🐍 Build & run clean, self-contained Python examples
+3. ✍️ Write notes anyone can understand in 3 minutes
+4. 🚀 Commit to GitHub & share progress on LinkedIn & X
+
+---
+
+## 🗂️ Repository Structure
 
 ```text
 nlp-from-scratch/
-├── README.md
-├── day-01-text-preprocessing/
+├── 📄 README.md                        # You are here!
+├── 📄 LICENSE                          # MIT License
+├── 📄 .gitignore                       # Standard Python ignores
+│
+├── 📁 day-01-text-preprocessing/       # 25 Dec 2026 — Cleaning text with NLTK
 │   ├── README.md
 │   └── text_preprocessing.py
-├── day-02-text-vectorization/
+│
+├── 📁 day-02-text-vectorization/       # 26 Dec 2026 — Turning text into vectors
 │   ├── README.md
 │   └── text_vectorization.py
-└── day-03-simple-rnn/
+│
+└── 📁 day-03-simple-rnn/               # 27 Dec 2026 — Sequence models & math
     ├── README.md
     └── simple_rnn.py
 ```
 
-## Connect With Me
+---
 
-- **GitHub:** https://github.com/kartiksalunkhe1000
-- **LinkedIn:** https://www.linkedin.com/in/kartik-salunkhe-07b3aa399/
-- **X (Twitter):** https://x.com/KartikS25022004
+## 🧪 Quick Start
+
+```bash
+# 1. Clone the repo
+git clone https://github.com/kartiksalunkhe1000/nlp-from-scratch.git
+cd nlp-from-scratch
+
+# 2. Install dependencies
+pip install nltk numpy scikit-learn
+
+# 3. Run any day!
+python day-01-text-preprocessing/text_preprocessing.py
+python day-02-text-vectorization/text_vectorization.py
+python day-03-simple-rnn/simple_rnn.py
+```
+
+> **Tip:** `day-02` and `day-03` run completely offline with zero dataset downloads. `day-01` automatically downloads the required small NLTK packages on its first run.
+
+---
+
+## 🔮 What's Next
+
+- [ ] LSTM & GRU (fixing the Vanishing Gradient problem)
+- [ ] Bidirectional RNN
+- [ ] Encoder–Decoder Architecture
+- [ ] Self-Attention Mechanism
+- [ ] Transformers & Modern LLMs
+
+---
+
+## 🤝 Connect With Me
+
+<div align="center">
+
+I'm learning in public and documenting every step. Feel free to ⭐ the repo or say hello!
+
+[![GitHub](https://img.shields.io/badge/GitHub-kartiksalunkhe1000-181717?style=for-the-badge&logo=github)](https://github.com/kartiksalunkhe1000)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Kartik%20Salunkhe-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kartik-salunkhe-07b3aa399/)
+[![X](https://img.shields.io/badge/X-@KartikS25022004-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/KartikS25022004)
+
+</div>
