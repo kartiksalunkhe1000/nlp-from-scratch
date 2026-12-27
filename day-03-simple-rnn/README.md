@@ -1,6 +1,6 @@
 <div align="center">
 
-[← Prev: Day 2](../day-02-text-vectorization/README.md) · [🏠 Home](../README.md)
+[← Prev: Day 2](../day-02-text-vectorization/README.md) · [🏠 Home](../README.md) · [Next: Day 4 →](../day-04-ann-lstm-gru/README.md)
 
 # 🧠 Day 3 — Simple RNN, BPTT & Vanishing Gradient
 
@@ -121,6 +121,6 @@ python simple_rnn.py
 
 <div align="center">
 
-[← Prev: Day 2](../day-02-text-vectorization/README.md) · [🏠 Home](../README.md)
+[← Prev: Day 2](../day-02-text-vectorization/README.md) · [🏠 Home](../README.md) · [Next: Day 4 →](../day-04-ann-lstm-gru/README.md)
 
 </div>
