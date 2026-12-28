@@ -1,6 +1,6 @@
 <div align="center">
 
-[← Prev: Day 3](../day-03-simple-rnn/README.md) · [🏠 Home](../README.md)
+[← Prev: Day 3](../day-03-simple-rnn/README.md) · [🏠 Home](../README.md) · [Next: Day 5 →](../day-05-birnn-transformers/README.md)
 
 # 🚀 Day 4 — ANN, LSTM, GRU & Next-Word Prediction
 
@@ -38,6 +38,6 @@ flowchart LR
 
 <div align="center">
 
-[← Prev: Day 3](../day-03-simple-rnn/README.md) · [🏠 Home](../README.md) · [Start: 01 ANN Fundamentals →](./01-ann-fundamentals/README.md)
+[← Prev: Day 3](../day-03-simple-rnn/README.md) · [🏠 Home](../README.md) · [Start: 01 ANN Fundamentals →](./01-ann-fundamentals/README.md) · [Next: Day 5 →](../day-05-birnn-transformers/README.md)
 
 </div>
