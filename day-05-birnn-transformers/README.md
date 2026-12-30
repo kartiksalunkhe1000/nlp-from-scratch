@@ -1,6 +1,6 @@
 <div align="center">
 
-[← Prev: Day 4](../day-04-ann-lstm-gru/README.md) · [🏠 Home](../README.md)
+[← Prev: Day 4](../day-04-ann-lstm-gru/README.md) · [🏠 Home](../README.md) · [Next: Day 6 →](../day-06-genai-langchain-basics/README.md)
 
 # ⚡ Day 5 — Bi-RNN, Seq2Seq, Attention & Complete Transformers
 
@@ -40,6 +40,6 @@ flowchart LR
 
 <div align="center">
 
-[← Prev: Day 4](../day-04-ann-lstm-gru/README.md) · [🏠 Home](../README.md) · [Start: 01 Bi-RNN & Attention →](./01-birnn-seq2seq-attention/README.md)
+[← Prev: Day 4](../day-04-ann-lstm-gru/README.md) · [🏠 Home](../README.md) · [Start: 01 Bi-RNN & Attention →](./01-birnn-seq2seq-attention/README.md) · [Next: Day 6 →](../day-06-genai-langchain-basics/README.md)
 
 </div>
