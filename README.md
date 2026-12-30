@@ -1,17 +1,17 @@
 <div align="center">
 
-# 🧠 NLP From Scratch 🚀
+# 🧠 NLP From Scratch → GenAI & RAG 🚀
 
-**My hands-on journey from cleaning raw text to mastering Bi-RNNs, Seq2Seq, Attention & Transformers — in simple English with runnable Python code.**
+**Hey! I'm documenting my daily journey from cleaning plain text to building real LLM & RAG apps — kept simple, friendly, and backed by runnable Python code. 😊**
 
-![Days Completed](https://img.shields.io/badge/Progress-5%20%2F%205%20Days-2ea44f?style=for-the-badge)
+![Days Completed](https://img.shields.io/badge/Progress-7%20%2F%207%20Days-2ea44f?style=for-the-badge)
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-GenAI%20%26%20RAG-1C3C3C?style=for-the-badge)
 ![NLTK](https://img.shields.io/badge/NLTK-Preprocessing-154f5b?style=for-the-badge)
-![NumPy](https://img.shields.io/badge/NumPy-DL%20%26%20Attention-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-Vectorization-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-DL%20Math-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)
 
-[📚 Daily Roadmap](#-daily-roadmap) • [🧪 Quick Start](#-quick-start) • [🔮 What's Next](#-whats-next) • [🤝 Connect](#-connect-with-me)
+[📚 Daily Roadmap](#-daily-roadmap) • [🧪 Quick Start](#-quick-start) • [🔮 What's Next](#-whats-next) • [🤝 Say Hi](#-connect-with-me)
 
 </div>
 
@@ -19,50 +19,55 @@
 
 ## 💡 The Big Picture
 
-Computers don't read English or Hindi — they only understand **numbers (`0, 1, 2...`)**.
-Here is the full journey from raw text to modern LLMs:
+Computers don't understand English or Hindi — only **numbers**! Here's how my first 7 days connect together:
 
 ```mermaid
 flowchart LR
-    A["📝 Raw Text\n(Day 1)"] --> B["🔢 Vectors\n(Day 2)"]
-    B --> C["🧠 Simple RNN\n(Day 3)"]
+    A["🧹 Clean Text\n(Day 1)"] --> B["🔢 Vectors\n(Day 2)"]
+    B --> C["🧠 RNNs\n(Day 3)"]
     C --> D["🚀 ANN, LSTM & GRU\n(Day 4)"]
-    D --> E["⚡ Bi-RNN & Transformers\n(Day 5)"]
+    D --> E["⚡ Transformers\n(Day 5)"]
+    E --> F["🦜 LangChain Basics\n(Day 6)"]
+    F --> G["🔍 Full RAG Pipeline\n(Day 7)"]
 ```
 
 ---
 
 ## 📚 Daily Roadmap
 
-| Day | Date | Module | Key Concepts | Notes | Code | Status |
+| Day | Date | Module | What I Explored | Notes | Code | Status |
 | :-: | :-: | --- | --- | :-: | :-: | :-: |
-| **01** | 25 Dec 2026 | **Text Preprocessing** | Tokenization, Stemming, Lemmatization, Stopwords, POS Tagging, NER | [📖 Notes](./day-01-text-preprocessing/README.md) | [🐍 Code](./day-01-text-preprocessing/text_preprocessing.py) | ✅ Done |
-| **02** | 26 Dec 2026 | **Text to Numbers** | One-Hot Encoding, BoW, N-Grams, TF-IDF, Word2Vec (CBOW / Skip-Gram), Avg Word2Vec | [📖 Notes](./day-02-text-vectorization/README.md) | [🐍 Code](./day-02-text-vectorization/text_vectorization.py) | ✅ Done |
-| **03** | 27 Dec 2026 | **Simple RNN** | ANN vs RNN, Forward Pass, Parameter Count, BPTT, Vanishing Gradient | [📖 Notes](./day-03-simple-rnn/README.md) | [🐍 Code](./day-03-simple-rnn/simple_rnn.py) | ✅ Done |
-| **04** | 27 Dec 2026 | **ANN, LSTM, GRU & Next-Word App** | Activations, Optimizers, Loss Functions, Dropout, Early Stopping, LSTM Gates, GRU, Next-Word Pipeline | [📖 Notes](./day-04-ann-lstm-gru/README.md) | [🐍 3 Demos](./day-04-ann-lstm-gru/README.md#-subfolders) | ✅ Done |
-| **05** | 29 Dec 2026 | **Bi-RNN, Seq2Seq & Transformers** | Bidirectional RNN, Seq2Seq, Bahdanau Attention, Self-Attention (Q/K/V), Multi-Head, Positional Encoding, LayerNorm, Masked & Cross-Attention, Interview Q&A & Practice | [📖 Notes](./day-05-birnn-transformers/README.md) | [🐍 4 Demos](./day-05-birnn-transformers/README.md#-subfolders) | ✅ Done |
+| **01** | 25 Dec 2026 | **Text Preprocessing** | Tokenization, Stemming, Lemmatization, Stopwords, POS, NER | [📖 Notes](./day-01-text-preprocessing/README.md) | [🐍 Code](./day-01-text-preprocessing/text_preprocessing.py) | ✅ Done |
+| **02** | 26 Dec 2026 | **Text to Numbers** | One-Hot, BoW, N-Grams, TF-IDF, Word2Vec (CBOW / Skip-Gram) | [📖 Notes](./day-02-text-vectorization/README.md) | [🐍 Code](./day-02-text-vectorization/text_vectorization.py) | ✅ Done |
+| **03** | 27 Dec 2026 | **Simple RNN** | ANN vs RNN, Forward Pass, Parameters, BPTT, Vanishing Gradient | [📖 Notes](./day-03-simple-rnn/README.md) | [🐍 Code](./day-03-simple-rnn/simple_rnn.py) | ✅ Done |
+| **04** | 27 Dec 2026 | **ANN, LSTM & GRU** | Activations, Losses, Dropout, LSTM Gates, GRU, Next-Word App | [📖 Notes](./day-04-ann-lstm-gru/README.md) | [🐍 3 Demos](./day-04-ann-lstm-gru/README.md#-subfolders) | ✅ Done |
+| **05** | 29 Dec 2026 | **Bi-RNN & Transformers** | Bi-RNN, Seq2Seq, Attention, Q/K/V, Multi-Head, PE, LayerNorm, Masked & Cross-Attention | [📖 Notes](./day-05-birnn-transformers/README.md) | [🐍 4 Demos](./day-05-birnn-transformers/README.md#-subfolders) | ✅ Done |
+| **06** | 30 Dec 2026 | **GenAI, LangChain & First RAG** | AI vs ML vs DL vs GenAI, LLM training & evolution, LCEL chains (`\|`), `.env` safety, Ollama & first RAG app | [📖 Notes](./day-06-genai-langchain-basics/README.md) | [🐍 Demo](./day-06-genai-langchain-basics/langchain_chain_demo.py) | ✅ Done |
+| **07** | 30 Dec 2026 | **RAG Pipeline & Vector DBs** | Document Loaders, Text Splitters, Embeddings (OpenAI/Ollama/HF), FAISS vs Chroma, Retrievers & Interview Q&A | [📖 Notes](./day-07-rag-pipeline-vectordbs/README.md) | [🐍 Demo](./day-07-rag-pipeline-vectordbs/rag_pipeline_demo.py) | ✅ Done |
 
 <details>
-<summary><b>⚡ Quick TL;DR — Click to peek inside each day</b></summary>
+<summary><b>⚡ Quick TL;DR — Click to peek inside the whole week!</b></summary>
 
 <br>
 
-- **Day 1 — Cleaning Text:** Split paragraphs into sentences/words, drop stopwords, normalize with Stemming/Lemmatization, tag grammar (POS) + names/places (NER).
-- **Day 2 — Counting → Meaning:** Start with sparse counts (`OHE`, `BoW`, `N-Grams`, `TF-IDF`) and upgrade to dense meaning-aware vectors (`Word2Vec`: `king - man + woman ≈ queen`).
-- **Day 3 — Reading in Order:** RNNs carry memory across words, but Sigmoid's tiny max derivative (`0.25`) causes vanishing gradients (`0.25^50 ≈ 7.89e-31`).
-- **Day 4 — Long Memory & Real Apps:** ANN building blocks + **LSTM (3 gates + cell state)** & **GRU (2 gates, ~25% fewer params)** + end-to-end **Next-Word Prediction** pipeline.
-- **Day 5 — Modern AI Foundations:** Read both ways (**Bi-RNN**), solve the Seq2Seq bottleneck (**Attention**), go fully parallel (**Transformer Encoder & Decoder**: `Q/K/V`, Multi-Head, Positional Encoding, Add & Norm, Causal & Cross-Attention), plus 16 Interview Q&A and verified numericals!
+- **Day 1:** Clean raw text first — tokenize, drop noisy stopwords, normalize words, and tag grammar/entities.
+- **Day 2:** Turn words into numbers — from simple counting (`BoW`, `TF-IDF`) to real meaning (`Word2Vec`).
+- **Day 3:** Read words in order with RNNs — and see why long sentences suffer from vanishing gradients.
+- **Day 4:** Fix forgetting with **LSTM (3 gates)** & **GRU (2 gates)**, plus core ANN training tricks.
+- **Day 5:** Go parallel with **Transformers** (`Q, K, V`, Multi-Head, Positional Encoding, LayerNorm, Causal & Cross-Attention) + verified math!
+- **Day 6:** Step into **GenAI & LangChain** — stitch prompts, LLMs, and output parsers cleanly using LCEL (`|`) + keep API keys safe in `.env`.
+- **Day 7:** Build a complete **RAG pipeline** — Load → Split → Embed → Store (`FAISS` / `Chroma`) → Retrieve → Answer!
 
 </details>
 
 ---
 
-## 🎯 My Daily Rules
+## 🎯 How I Study Every Day
 
-1. 📖 Learn one core NLP theme in simple English
-2. 🐍 Build & run clean, self-contained Python examples
-3. ✍️ Write notes anyone can understand in 3 minutes
-4. 🚀 Commit to GitHub & share progress on LinkedIn & X
+1. 📖 Understand the idea with a real-life analogy first
+2. 🐍 Run a small, clean Python demo (offline-friendly whenever possible!)
+3. ✍️ Write human-friendly notes anyone can skim in 3 minutes
+4. 🚀 Share progress on GitHub, LinkedIn & X
 
 ---
 
@@ -70,20 +75,17 @@ flowchart LR
 
 ```text
 nlp-from-scratch/
-├── 📄 README.md                        # You are here!
-├── 📄 LICENSE                          # MIT License
-├── 📄 .gitignore                       # Standard Python ignores
+├── 📄 README.md                          # You are here!
+├── 📄 LICENSE                            # MIT License
+├── 📄 .gitignore                         # Standard Python + .env ignores
 │
-├── 📁 day-01-text-preprocessing/       # 25 Dec 2026 — Cleaning text with NLTK
-├── 📁 day-02-text-vectorization/       # 26 Dec 2026 — Turning text into vectors
-├── 📁 day-03-simple-rnn/               # 27 Dec 2026 — Sequence models & math
-├── 📁 day-04-ann-lstm-gru/             # 27 Dec 2026 — ANN, LSTM, GRU & Next-Word App
-└── 📁 day-05-birnn-transformers/       # 29 Dec 2026 — Bi-RNN, Seq2Seq, Attention & Transformers
-    ├── README.md
-    ├── 📁 01-birnn-seq2seq-attention/
-    ├── 📁 02-transformers-encoder/
-    ├── 📁 03-transformers-decoder/
-    └── 📁 04-cheat-sheet-interview-practice/
+├── 📁 day-01-text-preprocessing/         # 25 Dec 2026 — NLTK cleaning
+├── 📁 day-02-text-vectorization/         # 26 Dec 2026 — BoW, TF-IDF & Word2Vec
+├── 📁 day-03-simple-rnn/                 # 27 Dec 2026 — Simple RNN & BPTT
+├── 📁 day-04-ann-lstm-gru/               # 27 Dec 2026 — ANN, LSTM, GRU & Next-Word
+├── 📁 day-05-birnn-transformers/         # 29 Dec 2026 — Bi-RNN & Transformers
+├── 📁 day-06-genai-langchain-basics/     # 30 Dec 2026 — GenAI, LangChain & LCEL
+└── 📁 day-07-rag-pipeline-vectordbs/     # 30 Dec 2026 — Loaders, Splitters, FAISS & Chroma
 ```
 
 ---
@@ -91,31 +93,26 @@ nlp-from-scratch/
 ## 🧪 Quick Start
 
 ```bash
-# 1. Clone the repo
 git clone https://github.com/kartiksalunkhe1000/nlp-from-scratch.git
 cd nlp-from-scratch
 
-# 2. Install dependencies
-pip install nltk numpy scikit-learn
-
-# 3. Run Day 5 Transformer demos (pure NumPy, works offline!)
-python day-05-birnn-transformers/01-birnn-seq2seq-attention/birnn_and_attention_demo.py
-python day-05-birnn-transformers/02-transformers-encoder/encoder_math_demo.py
-python day-05-birnn-transformers/03-transformers-decoder/decoder_attention_demo.py
-python day-05-birnn-transformers/04-cheat-sheet-interview-practice/verify_numericals.py
+# Run the newest Day 6 & Day 7 offline demos (zero API keys needed!)
+python day-06-genai-langchain-basics/langchain_chain_demo.py
+python day-07-rag-pipeline-vectordbs/rag_pipeline_demo.py
 ```
 
 ---
 
 ## 🔮 What's Next
 
-- [x] LSTM & GRU (fixing the Vanishing Gradient problem)
-- [x] Next-Word Prediction Pipeline (LSTM vs GRU)
-- [x] Bidirectional RNN
-- [x] Encoder–Decoder (Seq2Seq) & Bahdanau Attention
-- [x] Self-Attention & Complete Transformer Architecture
-- [ ] Hugging Face Transformers (BERT, GPT fine-tuning)
-- [ ] Modern LLMs, RAG & Prompt Engineering
+- [x] NLTK, Vectorization & Word2Vec
+- [x] Simple RNN, LSTM, GRU & Bi-RNN
+- [x] Complete Transformer Architecture
+- [x] LangChain Basics, LCEL & Ollama
+- [x] RAG Pipeline (Loaders, Splitters, Embeddings, FAISS & Chroma)
+- [ ] Chat History, Agents & Tool Calling
+- [ ] Deploying Real GenAI Web Apps
+- [ ] Fine-tuning (LoRA / QLoRA)
 
 ---
 
@@ -123,7 +120,7 @@ python day-05-birnn-transformers/04-cheat-sheet-interview-practice/verify_numeri
 
 <div align="center">
 
-I'm learning in public and documenting every step. Feel free to ⭐ the repo or say hello!
+Learning in public, one day at a time! If these notes helped you, drop a ⭐ or say hi! 👋
 
 [![GitHub](https://img.shields.io/badge/GitHub-kartiksalunkhe1000-181717?style=for-the-badge&logo=github)](https://github.com/kartiksalunkhe1000)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Kartik%20Salunkhe-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kartik-salunkhe-07b3aa399/)
